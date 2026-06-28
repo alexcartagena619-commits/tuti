@@ -122,4 +122,8 @@ public class Persona {
         }
         return "Sin clasificacion";
     }
+
+    void iprimir() {
+        throw new UnsupportedOperationException("Not supported yet."); 
+    }
 }

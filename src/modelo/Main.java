@@ -65,15 +65,15 @@ public class Main {
         for (int i = 0; i < clientes.size(); i++) {
             Cliente c = clientes.get(i);
             System.out.println((i + 1) + ". " + c.getNombres() + " " + c.getApellidos()
-                + " | Cedula: " + c.getCedula() + " | Valida: " + c.validarCedula()
-                + " | Edad: " + c.calcularEdad() + " | Grupo: " + c.grupoEtario());
+                    + " | Cedula: " + c.getCedula() + " | Valida: " + c.validarCedula()
+                    + " | Edad: " + c.calcularEdad() + " | Grupo: " + c.grupoEtario());
         }
 
         System.out.println("\n--- EMPLEADOS (100) ---");
         for (int i = 0; i < empleados.size(); i++) {
             Empleado e = empleados.get(i);
             System.out.println((i + 1) + ". " + e.getNombres() + " | Cargo: " + e.getCargo()
-                + " | Sueldo: $" + e.getSueldo() + " | Edad: " + e.calcularEdad());
+                    + " | Sueldo: $" + e.getSueldo() + " | Edad: " + e.calcularEdad());
         }
 
         System.out.println("\n--- PRODUCTOS (100) ---");
@@ -86,14 +86,14 @@ public class Main {
         for (int i = 0; i < pedidos.size(); i++) {
             Pedido p = pedidos.get(i);
             System.out.println((i + 1) + ". Cliente: " + p.getCliente() + " | Producto: " + p.getProducto()
-                + " | Cant: " + p.getCantidad() + " | Total: $" + p.getTotal());
+                    + " | Cant: " + p.getCantidad() + " | Total: $" + p.getTotal());
         }
 
         System.out.println("\n--- SUCURSALES (100) ---");
         for (int i = 0; i < sucursalesLista.size(); i++) {
             Sucursal s = sucursalesLista.get(i);
             System.out.println((i + 1) + ". " + s.getNombre() + " | Dir: " + s.getDireccion()
-                + " | Tel: " + s.getTelefono());
+                    + " | Tel: " + s.getTelefono());
         }
 
         System.out.println("\n=== DEMOSTRACION DE METODOS DE PERSONA ===");
@@ -105,6 +105,12 @@ public class Main {
         System.out.println("Grupo Etario: " + demo.grupoEtario());
 
         System.out.println("\nTotal objetos creados: " + (clientes.size() + empleados.size()
-            + listaProductos.size() + pedidos.size() + sucursalesLista.size()));
+                + listaProductos.size() + pedidos.size() + sucursalesLista.size()));
+
+        for (int i = 0; i < 100; i++) {
+            Persona p1 = new Persona();
+            p1.setNombres("persona" + i);
+            p1.iprimir();
+        }
     }
 }
